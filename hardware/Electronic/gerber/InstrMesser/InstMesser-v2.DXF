@@ -1,0 +1,2878 @@
+  0
+SECTION
+  2
+HEADER
+  9
+$ACADVER
+  1
+AC1009
+  9
+$ANGDIR
+  70
+0
+  9
+$CECOLOR
+  62
+256
+  9
+$CELTYPE
+  6
+BYLAYER
+  9
+$EXTMIN
+  10
+1.1594
+  20
+1.0412
+  9
+$EXTMAX
+  10
+38.9175
+  20
+34.1986
+  9
+$FILLMODE
+  70
+1
+  9
+$MIRRTEXT
+  70
+0
+  0
+ENDSEC
+  0
+SECTION
+  2
+TABLES
+  0
+TABLE
+  2
+LAYER
+  70
+23
+  0
+LAYER
+  2
+Top_Assembly
+  70
+64
+  62
+2
+  6
+CONTINUOUS
+  0
+LAYER
+  2
+Drill_Bottom
+  70
+64
+  62
+12
+  6
+CONTINUOUS
+  0
+ENDTAB
+  0
+ENDSEC
+  0
+SECTION
+  2
+ENTITIES
+  0
+POLYLINE
+  8
+Top_Assembly
+  6
+CONTINUOUS
+  66
+1
+  70
+0
+  40
+0.3
+  41
+0.3
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+34.3167
+  20
+17.6199
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+34.2259
+  20
+15.887
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+33.9545
+  20
+14.173
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+33.5053
+  20
+12.4968
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+32.8834
+  20
+10.8768
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+32.0956
+  20
+9.3306
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+31.1505
+  20
+7.8752
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+30.0584
+  20
+6.5266
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+28.8314
+  20
+5.2996
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+27.4828
+  20
+4.2075
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+26.0274
+  20
+3.2624
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+24.4812
+  20
+2.4745
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+22.8612
+  20
+1.8527
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+21.185
+  20
+1.4035
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+19.471
+  20
+1.1321
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+17.7381
+  20
+1.0412
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+16.0052
+  20
+1.1321
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+14.2912
+  20
+1.4035
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+12.615
+  20
+1.8526
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+10.995
+  20
+2.4745
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+9.4488
+  20
+3.2623
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+7.9934
+  20
+4.2075
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+6.6448
+  20
+5.2995
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+5.4178
+  20
+6.5266
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+4.3257
+  20
+7.8752
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+3.3806
+  20
+9.3305
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+2.5927
+  20
+10.8767
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+1.9709
+  20
+12.4968
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+1.5217
+  20
+14.173
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+1.2503
+  20
+15.8869
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+1.1594
+  20
+17.6199
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+1.2502
+  20
+19.3528
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+1.5217
+  20
+21.0668
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+1.9708
+  20
+22.743
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+2.5927
+  20
+24.3631
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+3.3805
+  20
+25.9092
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+4.3257
+  20
+27.3646
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+5.4177
+  20
+28.7132
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+6.6448
+  20
+29.9403
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+7.9934
+  20
+31.0323
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+9.4488
+  20
+31.9775
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+10.9949
+  20
+32.7653
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+12.615
+  20
+33.3872
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+14.2912
+  20
+33.8363
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+16.0052
+  20
+34.1077
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+17.7381
+  20
+34.1986
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+19.471
+  20
+34.1077
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+21.185
+  20
+33.8363
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+22.8612
+  20
+33.3871
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+24.4813
+  20
+32.7653
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+26.0274
+  20
+31.9774
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+27.4828
+  20
+31.0323
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+28.8314
+  20
+29.9402
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+30.0585
+  20
+28.7132
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+31.1505
+  20
+27.3646
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+32.0957
+  20
+25.9092
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+32.8835
+  20
+24.363
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+33.5054
+  20
+22.743
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+33.9545
+  20
+21.0668
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+34.2259
+  20
+19.3528
+  42
+0
+  0
+VERTEX
+  8
+Top_Assembly
+  10
+34.3168
+  20
+17.6199
+  42
+0
+  0
+SEQEND
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+5.5887
+  20
+17.6275
+  39
+0.0
+  40
+1.6
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+23.845
+  20
+7.15
+  39
+0.0
+  40
+1.6
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+23.845
+  20
+28.105
+  39
+0.0
+  40
+1.6
+  0
+POLYLINE
+  8
+Drill_Bottom
+  6
+CONTINUOUS
+  66
+1
+  70
+0
+  40
+0.0
+  41
+0.0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.7175
+  20
+16.355
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.7175
+  20
+14.455
+  42
+0
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Drill_Bottom
+  6
+CONTINUOUS
+  66
+1
+  70
+0
+  40
+0.0
+  41
+0.0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.1175
+  20
+14.455
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.1212
+  20
+14.4081
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.1322
+  20
+14.3623
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.1502
+  20
+14.3188
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.1748
+  20
+14.2787
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.2054
+  20
+14.2429
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.2412
+  20
+14.2123
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.2813
+  20
+14.1877
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.3248
+  20
+14.1697
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.3706
+  20
+14.1587
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.4175
+  20
+14.155
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.4644
+  20
+14.1587
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.5102
+  20
+14.1697
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.5537
+  20
+14.1877
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.5938
+  20
+14.2123
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.6296
+  20
+14.2429
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.6602
+  20
+14.2787
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.6848
+  20
+14.3188
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.7028
+  20
+14.3623
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.7138
+  20
+14.4081
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.7175
+  20
+14.455
+  42
+0
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Drill_Bottom
+  6
+CONTINUOUS
+  66
+1
+  70
+0
+  40
+0.0
+  41
+0.0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.1175
+  20
+14.455
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.1175
+  20
+16.355
+  42
+0
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Drill_Bottom
+  6
+CONTINUOUS
+  66
+1
+  70
+0
+  40
+0.0
+  41
+0.0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.7175
+  20
+16.355
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.7138
+  20
+16.4019
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.7028
+  20
+16.4477
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.6848
+  20
+16.4912
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.6602
+  20
+16.5313
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.6296
+  20
+16.5671
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.5938
+  20
+16.5977
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.5537
+  20
+16.6223
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.5102
+  20
+16.6403
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.4644
+  20
+16.6513
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.4175
+  20
+16.655
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.3706
+  20
+16.6513
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.3248
+  20
+16.6403
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.2813
+  20
+16.6223
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.2412
+  20
+16.5977
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.2054
+  20
+16.5671
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.1748
+  20
+16.5313
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.1502
+  20
+16.4912
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.1322
+  20
+16.4477
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.1212
+  20
+16.4019
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+32.1175
+  20
+16.355
+  42
+0
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Drill_Bottom
+  6
+CONTINUOUS
+  66
+1
+  70
+0
+  40
+0.0
+  41
+0.0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.7175
+  20
+22.755
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.7175
+  20
+21.455
+  42
+0
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Drill_Bottom
+  6
+CONTINUOUS
+  66
+1
+  70
+0
+  40
+0.0
+  41
+0.0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.1175
+  20
+21.455
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.1212
+  20
+21.4081
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.1322
+  20
+21.3623
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.1502
+  20
+21.3188
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.1748
+  20
+21.2787
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.2054
+  20
+21.2429
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.2412
+  20
+21.2123
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.2813
+  20
+21.1877
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.3248
+  20
+21.1697
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.3706
+  20
+21.1587
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.4175
+  20
+21.155
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.4644
+  20
+21.1587
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.5102
+  20
+21.1697
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.5537
+  20
+21.1877
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.5938
+  20
+21.2123
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.6296
+  20
+21.2429
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.6602
+  20
+21.2787
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.6848
+  20
+21.3188
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.7028
+  20
+21.3623
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.7138
+  20
+21.4081
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.7175
+  20
+21.455
+  42
+0
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Drill_Bottom
+  6
+CONTINUOUS
+  66
+1
+  70
+0
+  40
+0.0
+  41
+0.0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.1175
+  20
+21.455
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.1175
+  20
+22.755
+  42
+0
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Drill_Bottom
+  6
+CONTINUOUS
+  66
+1
+  70
+0
+  40
+0.0
+  41
+0.0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.7175
+  20
+22.755
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.7138
+  20
+22.8019
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.7028
+  20
+22.8477
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.6848
+  20
+22.8912
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.6602
+  20
+22.9313
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.6296
+  20
+22.9671
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.5938
+  20
+22.9977
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.5537
+  20
+23.0223
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.5102
+  20
+23.0403
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.4644
+  20
+23.0513
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.4175
+  20
+23.055
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.3706
+  20
+23.0513
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.3248
+  20
+23.0403
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.2813
+  20
+23.0223
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.2412
+  20
+22.9977
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.2054
+  20
+22.9671
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.1748
+  20
+22.9313
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.1502
+  20
+22.8912
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.1322
+  20
+22.8477
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.1212
+  20
+22.8019
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.1175
+  20
+22.755
+  42
+0
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Drill_Bottom
+  6
+CONTINUOUS
+  66
+1
+  70
+0
+  40
+0.0
+  41
+0.0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.4675
+  20
+15.505
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+26.3675
+  20
+15.505
+  42
+0
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Drill_Bottom
+  6
+CONTINUOUS
+  66
+1
+  70
+0
+  40
+0.0
+  41
+0.0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+26.3675
+  20
+14.905
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+26.4144
+  20
+14.9087
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+26.4602
+  20
+14.9197
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+26.5037
+  20
+14.9377
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+26.5438
+  20
+14.9623
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+26.5796
+  20
+14.9929
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+26.6102
+  20
+15.0287
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+26.6348
+  20
+15.0688
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+26.6528
+  20
+15.1123
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+26.6638
+  20
+15.1581
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+26.6675
+  20
+15.205
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+26.6638
+  20
+15.2519
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+26.6528
+  20
+15.2977
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+26.6348
+  20
+15.3412
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+26.6102
+  20
+15.3813
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+26.5796
+  20
+15.4171
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+26.5438
+  20
+15.4477
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+26.5037
+  20
+15.4723
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+26.4602
+  20
+15.4903
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+26.4144
+  20
+15.5013
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+26.3675
+  20
+15.505
+  42
+0
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Drill_Bottom
+  6
+CONTINUOUS
+  66
+1
+  70
+0
+  40
+0.0
+  41
+0.0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+26.3675
+  20
+14.905
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.4675
+  20
+14.905
+  42
+0
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Drill_Bottom
+  6
+CONTINUOUS
+  66
+1
+  70
+0
+  40
+0.0
+  41
+0.0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.4675
+  20
+15.505
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.4206
+  20
+15.5013
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.3748
+  20
+15.4903
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.3313
+  20
+15.4723
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.2912
+  20
+15.4477
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.2554
+  20
+15.4171
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.2248
+  20
+15.3813
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.2002
+  20
+15.3412
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.1822
+  20
+15.2977
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.1712
+  20
+15.2519
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.1675
+  20
+15.205
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.1712
+  20
+15.1581
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.1822
+  20
+15.1123
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.2002
+  20
+15.0688
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.2248
+  20
+15.0287
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.2554
+  20
+14.9929
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.2912
+  20
+14.9623
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.3313
+  20
+14.9377
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.3748
+  20
+14.9197
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.4206
+  20
+14.9087
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+24.4675
+  20
+14.905
+  42
+0
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Drill_Bottom
+  6
+CONTINUOUS
+  66
+1
+  70
+0
+  40
+0.0
+  41
+0.0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+23.5175
+  20
+13.755
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+23.5175
+  20
+12.455
+  42
+0
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Drill_Bottom
+  6
+CONTINUOUS
+  66
+1
+  70
+0
+  40
+0.0
+  41
+0.0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+22.9175
+  20
+12.455
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+22.9212
+  20
+12.4081
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+22.9322
+  20
+12.3623
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+22.9502
+  20
+12.3188
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+22.9748
+  20
+12.2787
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+23.0054
+  20
+12.2429
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+23.0412
+  20
+12.2123
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+23.0813
+  20
+12.1877
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+23.1248
+  20
+12.1697
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+23.1706
+  20
+12.1587
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+23.2175
+  20
+12.155
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+23.2644
+  20
+12.1587
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+23.3102
+  20
+12.1697
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+23.3537
+  20
+12.1877
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+23.3938
+  20
+12.2123
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+23.4296
+  20
+12.2429
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+23.4602
+  20
+12.2787
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+23.4848
+  20
+12.3188
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+23.5028
+  20
+12.3623
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+23.5138
+  20
+12.4081
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+23.5175
+  20
+12.455
+  42
+0
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Drill_Bottom
+  6
+CONTINUOUS
+  66
+1
+  70
+0
+  40
+0.0
+  41
+0.0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+22.9175
+  20
+12.455
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+22.9175
+  20
+13.755
+  42
+0
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Drill_Bottom
+  6
+CONTINUOUS
+  66
+1
+  70
+0
+  40
+0.0
+  41
+0.0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+23.5175
+  20
+13.755
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+23.5138
+  20
+13.8019
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+23.5028
+  20
+13.8477
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+23.4848
+  20
+13.8912
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+23.4602
+  20
+13.9313
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+23.4296
+  20
+13.9671
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+23.3938
+  20
+13.9977
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+23.3537
+  20
+14.0223
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+23.3102
+  20
+14.0403
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+23.2644
+  20
+14.0513
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+23.2175
+  20
+14.055
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+23.1706
+  20
+14.0513
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+23.1248
+  20
+14.0403
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+23.0813
+  20
+14.0223
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+23.0412
+  20
+13.9977
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+23.0054
+  20
+13.9671
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+22.9748
+  20
+13.9313
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+22.9502
+  20
+13.8912
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+22.9322
+  20
+13.8477
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+22.9212
+  20
+13.8019
+  42
+0
+  0
+VERTEX
+  8
+Drill_Bottom
+  10
+22.9175
+  20
+13.755
+  42
+0
+  0
+SEQEND
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+16.225
+  20
+23.9775
+  39
+0.0
+  40
+0.75
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+16.225
+  20
+15.5637
+  39
+0.0
+  40
+0.75
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+16.225
+  20
+19.85
+  39
+0.0
+  40
+0.75
+  0
+ENDSEC
+  0
+EOF

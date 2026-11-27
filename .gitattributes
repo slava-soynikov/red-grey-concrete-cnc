@@ -1,0 +1,18 @@
+# CAD / EDA binaries go to Git LFS
+*.SLDPRT filter=lfs diff=lfs merge=lfs -text
+*.sldprt filter=lfs diff=lfs merge=lfs -text
+*.SLDASM filter=lfs diff=lfs merge=lfs -text
+*.sldasm filter=lfs diff=lfs merge=lfs -text
+*.SLDDRW filter=lfs diff=lfs merge=lfs -text
+*.slddrw filter=lfs diff=lfs merge=lfs -text
+*.STEP   filter=lfs diff=lfs merge=lfs -text
+*.step   filter=lfs diff=lfs merge=lfs -text
+*.stp    filter=lfs diff=lfs merge=lfs -text
+*.STL    filter=lfs diff=lfs merge=lfs -text
+*.stl    filter=lfs diff=lfs merge=lfs -text
+*.dwg    filter=lfs diff=lfs merge=lfs -text
+*.dip    filter=lfs diff=lfs merge=lfs -text
+*.dch    filter=lfs diff=lfs merge=lfs -text
+*.e10    filter=lfs diff=lfs merge=lfs -text
+*.e12    filter=lfs diff=lfs merge=lfs -text
+*.zip    filter=lfs diff=lfs merge=lfs -text

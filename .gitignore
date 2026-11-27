@@ -1,0 +1,15 @@
+# SolidWorks / AutoCAD temp and backup files
+~$*
+*.bak
+*.dwl
+*.dwl2
+*_recover*.dwg
+*.err
+*.log
+# DipTrace backups
+*.dchbak
+*~
+# Private / vendor material never belongs here
+Costs/
+Rechnungen/
+*.pdf

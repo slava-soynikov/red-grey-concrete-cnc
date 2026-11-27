@@ -1,0 +1,306 @@
+  0
+SECTION
+  2
+HEADER
+  9
+$ACADVER
+  1
+AC1009
+  9
+$ANGDIR
+  70
+0
+  9
+$CECOLOR
+  62
+256
+  9
+$CELTYPE
+  6
+BYLAYER
+  9
+$EXTMIN
+  10
+0.0
+  20
+0.0
+  9
+$EXTMAX
+  10
+50.8
+  20
+13.97
+  9
+$FILLMODE
+  70
+1
+  9
+$MIRRTEXT
+  70
+0
+  0
+ENDSEC
+  0
+SECTION
+  2
+TABLES
+  0
+TABLE
+  2
+LAYER
+  70
+23
+  0
+LAYER
+  2
+Drill_Top
+  70
+64
+  62
+11
+  6
+CONTINUOUS
+  0
+LAYER
+  2
+Board_Outline
+  70
+64
+  62
+21
+  6
+CONTINUOUS
+  0
+ENDTAB
+  0
+ENDSEC
+  0
+SECTION
+  2
+ENTITIES
+  0
+CIRCLE
+  8
+Drill_Top
+  10
+48.26
+  20
+5.08
+  39
+0.0
+  40
+0.6
+  0
+CIRCLE
+  8
+Drill_Top
+  10
+43.1799
+  20
+5.08
+  39
+0.0
+  40
+0.6
+  0
+CIRCLE
+  8
+Drill_Top
+  10
+38.1
+  20
+5.08
+  39
+0.0
+  40
+0.6
+  0
+CIRCLE
+  8
+Drill_Top
+  10
+33.02
+  20
+5.08
+  39
+0.0
+  40
+0.6
+  0
+CIRCLE
+  8
+Drill_Top
+  10
+27.94
+  20
+5.08
+  39
+0.0
+  40
+0.6
+  0
+CIRCLE
+  8
+Drill_Top
+  10
+22.86
+  20
+5.08
+  39
+0.0
+  40
+0.6
+  0
+CIRCLE
+  8
+Drill_Top
+  10
+17.78
+  20
+5.08
+  39
+0.0
+  40
+0.6
+  0
+CIRCLE
+  8
+Drill_Top
+  10
+12.7
+  20
+5.08
+  39
+0.0
+  40
+0.6
+  0
+CIRCLE
+  8
+Drill_Top
+  10
+7.6199
+  20
+5.08
+  39
+0.0
+  40
+0.6
+  0
+CIRCLE
+  8
+Drill_Top
+  10
+2.54
+  20
+5.08
+  39
+0.0
+  40
+0.6
+  0
+CIRCLE
+  8
+Drill_Top
+  10
+12.7
+  20
+10.4775
+  39
+0.0
+  40
+0.3
+  0
+CIRCLE
+  8
+Drill_Top
+  10
+43.18
+  20
+10.4775
+  39
+0.0
+  40
+0.3
+  0
+CIRCLE
+  8
+Drill_Top
+  10
+27.877
+  20
+10.4775
+  39
+0.0
+  40
+0.3
+  0
+POLYLINE
+  8
+Board_Outline
+  6
+CONTINUOUS
+  66
+1
+  70
+0
+  40
+0.12
+  41
+0.12
+  0
+VERTEX
+  8
+Board_Outline
+  10
+0.0
+  20
+0.0
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+50.8
+  20
+0.0
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+50.8
+  20
+13.97
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+0.0
+  20
+13.97
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+0.0
+  20
+0.0
+  42
+0
+  0
+SEQEND
+  0
+ENDSEC
+  0
+EOF

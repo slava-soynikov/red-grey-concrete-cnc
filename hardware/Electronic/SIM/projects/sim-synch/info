@@ -1,0 +1,78 @@
+{
+  "uuid": "21bc4bea1c362430925450147802da7a",
+  "path": "Offline/sim-synch",
+  "name": "sim-synch",
+  "content": "",
+  "created_at": "2024-08-03 12:45:42",
+  "updated_at": "2024-08-03 12:53:25",
+  "stick": "",
+  "documents": [
+    {
+      "uuid": "b35e2de51aa513efecf1ef581ac008e6",
+      "title": "Sheet_1",
+      "description": "",
+      "docType": "1",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "b0248eb51e084227889f2cb84eab79c4": 5,
+        "e33cc1be9d5e4d929dda60b4eb023d72": 5
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "1N4007W",
+          5,
+          "SOD-123_L2.8-W1.8-LS3.7-RD",
+          "D1,D2,D3,D4,D5",
+          {
+            "Manufacturer Part": "1N4007W",
+            "Manufacturer": "BLUE ROCKET",
+            "Supplier": "LCSC",
+            "Supplier Part": "C328592"
+          }
+        ],
+        [
+          "1k",
+          4,
+          "R0603",
+          "R1,R2,R3,R4",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "10k",
+          1,
+          "R0603",
+          "R5",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ]
+      ],
+      "updateTime": 1722682405,
+      "createTime": 1722681943,
+      "histories": [],
+      "created_at": "2024-08-03 12:45:43",
+      "updated_at": "2024-08-03 12:53:25"
+    }
+  ],
+  "sort": [],
+  "title": "sim-synch",
+  "foldername": "sim-synch",
+  "schfilename": "sim-synch.json",
+  "schfilemtime": 1722682405822
+}

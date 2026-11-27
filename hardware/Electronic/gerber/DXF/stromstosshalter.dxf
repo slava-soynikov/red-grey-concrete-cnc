@@ -1,0 +1,630 @@
+  0
+SECTION
+  2
+HEADER
+  9
+$ACADVER
+  1
+AC1009
+  9
+$ANGDIR
+  70
+0
+  9
+$CECOLOR
+  62
+256
+  9
+$CELTYPE
+  6
+BYLAYER
+  9
+$EXTMIN
+  10
+0.0
+  20
+0.0
+  9
+$EXTMAX
+  10
+57.0
+  20
+57.0
+  9
+$FILLMODE
+  70
+1
+  9
+$MIRRTEXT
+  70
+0
+  0
+ENDSEC
+  0
+SECTION
+  2
+TABLES
+  0
+TABLE
+  2
+LAYER
+  70
+23
+  0
+LAYER
+  2
+Drill_Bottom
+  70
+64
+  62
+12
+  6
+CONTINUOUS
+  0
+LAYER
+  2
+Board_Outline
+  70
+64
+  62
+21
+  6
+CONTINUOUS
+  0
+ENDTAB
+  0
+ENDSEC
+  0
+SECTION
+  2
+ENTITIES
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-43.7692
+  20
+51.7129
+  39
+0.0
+  40
+0.6
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-43.7692
+  20
+46.6329
+  39
+0.0
+  40
+0.6
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-53.0
+  20
+53.0
+  39
+0.0
+  40
+2.0
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-4.0
+  20
+4.0
+  39
+0.0
+  40
+2.0
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-4.0
+  20
+53.0
+  39
+0.0
+  40
+2.0
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-53.0
+  20
+4.0
+  39
+0.0
+  40
+2.0
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-4.5712
+  20
+22.435
+  39
+0.0
+  40
+0.6
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-4.5712
+  20
+27.5149
+  39
+0.0
+  40
+0.6
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-4.5712
+  20
+32.5949
+  39
+0.0
+  40
+0.6
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-4.5712
+  20
+37.675
+  39
+0.0
+  40
+0.6
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-43.5
+  20
+9.0
+  39
+0.0
+  40
+0.6
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-43.5
+  20
+3.92
+  39
+0.0
+  40
+0.6
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-43.6104
+  20
+23.0
+  39
+0.0
+  40
+0.6
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-43.6104
+  20
+17.92
+  39
+0.0
+  40
+0.6
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-43.6103
+  20
+36.7904
+  39
+0.0
+  40
+0.6
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-43.6105
+  20
+31.7104
+  39
+0.0
+  40
+0.6
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-15.2892
+  20
+19.9629
+  39
+0.0
+  40
+0.25
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-15.2892
+  20
+17.4229
+  39
+0.0
+  40
+0.25
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-15.2892
+  20
+14.8829
+  39
+0.0
+  40
+0.25
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-22.9092
+  20
+14.8829
+  39
+0.0
+  40
+0.25
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-22.9092
+  20
+17.4229
+  39
+0.0
+  40
+0.25
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-22.9092
+  20
+19.9629
+  39
+0.0
+  40
+0.25
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-15.2891
+  20
+34.2503
+  39
+0.0
+  40
+0.25
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-15.2892
+  20
+31.7103
+  39
+0.0
+  40
+0.25
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-15.2892
+  20
+29.1703
+  39
+0.0
+  40
+0.25
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-22.9092
+  20
+29.1705
+  39
+0.0
+  40
+0.25
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-22.9092
+  20
+31.7105
+  39
+0.0
+  40
+0.25
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-22.9091
+  20
+34.2505
+  39
+0.0
+  40
+0.25
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-15.4479
+  20
+46.7916
+  39
+0.0
+  40
+0.25
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-15.4479
+  20
+44.2516
+  39
+0.0
+  40
+0.25
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-15.4479
+  20
+41.7116
+  39
+0.0
+  40
+0.25
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-23.0679
+  20
+41.7116
+  39
+0.0
+  40
+0.25
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-23.0679
+  20
+44.2516
+  39
+0.0
+  40
+0.25
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-23.0679
+  20
+46.7916
+  39
+0.0
+  40
+0.25
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-30.0
+  20
+9.6837
+  39
+0.0
+  40
+0.75
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-30.0
+  20
+40.64
+  39
+0.0
+  40
+0.75
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-30.0
+  20
+25.0
+  39
+0.0
+  40
+0.75
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-30.0
+  20
+53.4987
+  39
+0.0
+  40
+0.75
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-30.0
+  20
+25.0
+  39
+0.0
+  40
+0.75
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-30.0
+  20
+40.64
+  39
+0.0
+  40
+0.75
+  0
+POLYLINE
+  8
+Board_Outline
+  6
+CONTINUOUS
+  66
+1
+  70
+0
+  40
+0.12
+  41
+0.12
+  0
+VERTEX
+  8
+Board_Outline
+  10
+0.0
+  20
+57.0
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+-57.0
+  20
+57.0
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+-57.0
+  20
+0.0
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+0.0
+  20
+0.0
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+0.0
+  20
+57.0
+  42
+0
+  0
+SEQEND
+  0
+ENDSEC
+  0
+EOF

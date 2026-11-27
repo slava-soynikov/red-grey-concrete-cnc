@@ -1,0 +1,750 @@
+  0
+SECTION
+  2
+HEADER
+  9
+$ACADVER
+  1
+AC1009
+  9
+$ANGDIR
+  70
+0
+  9
+$CECOLOR
+  62
+256
+  9
+$CELTYPE
+  6
+BYLAYER
+  9
+$EXTMIN
+  10
+0.0
+  20
+0.0
+  9
+$EXTMAX
+  10
+41.0
+  20
+53.0
+  9
+$FILLMODE
+  70
+1
+  9
+$MIRRTEXT
+  70
+0
+  0
+ENDSEC
+  0
+SECTION
+  2
+TABLES
+  0
+TABLE
+  2
+LAYER
+  70
+23
+  0
+LAYER
+  2
+Drill_Bottom
+  70
+64
+  62
+12
+  6
+CONTINUOUS
+  0
+LAYER
+  2
+Board_Outline
+  70
+64
+  62
+21
+  6
+CONTINUOUS
+  0
+ENDTAB
+  0
+ENDSEC
+  0
+SECTION
+  2
+ENTITIES
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-8.0012
+  20
+43.1885
+  39
+0.0
+  40
+0.4
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-8.0012
+  20
+40.4275
+  39
+0.0
+  40
+0.4
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-8.0012
+  20
+37.6665
+  39
+0.0
+  40
+0.4
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-8.0012
+  20
+34.9055
+  39
+0.0
+  40
+0.4
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-8.0012
+  20
+32.1445
+  39
+0.0
+  40
+0.4
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-8.0012
+  20
+29.3835
+  39
+0.0
+  40
+0.4
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-8.0012
+  20
+26.6225
+  39
+0.0
+  40
+0.4
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-8.0012
+  20
+23.8615
+  39
+0.0
+  40
+0.4
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-8.0012
+  20
+21.1005
+  39
+0.0
+  40
+0.4
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-8.0012
+  20
+18.3395
+  39
+0.0
+  40
+0.4
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-8.0012
+  20
+15.5785
+  39
+0.0
+  40
+0.4
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-8.0012
+  20
+12.8175
+  39
+0.0
+  40
+0.4
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-8.0012
+  20
+10.0565
+  39
+0.0
+  40
+0.4
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-5.1612
+  20
+41.8078
+  39
+0.0
+  40
+0.4
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-5.1612
+  20
+39.0468
+  39
+0.0
+  40
+0.4
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-5.1612
+  20
+36.2858
+  39
+0.0
+  40
+0.4
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-5.1612
+  20
+33.5248
+  39
+0.0
+  40
+0.4
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-5.1612
+  20
+30.7638
+  39
+0.0
+  40
+0.4
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-5.1612
+  20
+28.0028
+  39
+0.0
+  40
+0.4
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-5.1612
+  20
+25.2418
+  39
+0.0
+  40
+0.4
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-5.1612
+  20
+22.4808
+  39
+0.0
+  40
+0.4
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-5.1612
+  20
+19.7198
+  39
+0.0
+  40
+0.4
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-5.1612
+  20
+16.9588
+  39
+0.0
+  40
+0.4
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-5.1612
+  20
+14.1978
+  39
+0.0
+  40
+0.4
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-5.1612
+  20
+11.4368
+  39
+0.0
+  40
+0.4
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-6.5812
+  20
+3.0965
+  39
+0.0
+  40
+1.63
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-6.5812
+  20
+50.1485
+  39
+0.0
+  40
+1.63
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-15.63
+  20
+46.1487
+  39
+0.0
+  40
+0.75
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-19.44
+  20
+46.1488
+  39
+0.0
+  40
+0.75
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-23.25
+  20
+46.1487
+  39
+0.0
+  40
+0.75
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-27.06
+  20
+46.1488
+  39
+0.0
+  40
+0.75
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-30.87
+  20
+46.1488
+  39
+0.0
+  40
+0.75
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-34.68
+  20
+46.1488
+  39
+0.0
+  40
+0.75
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-14.36
+  20
+19.32
+  39
+0.0
+  40
+0.75
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-11.82
+  20
+46.1487
+  39
+0.0
+  40
+0.75
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-14.36
+  20
+14.24
+  39
+0.0
+  40
+0.75
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-32.4413
+  20
+20.0263
+  39
+0.0
+  40
+0.4
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-32.4413
+  20
+22.5663
+  39
+0.0
+  40
+0.4
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-32.4413
+  20
+25.1063
+  39
+0.0
+  40
+0.4
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-32.4413
+  20
+27.6463
+  39
+0.0
+  40
+0.4
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-32.4413
+  20
+30.1863
+  39
+0.0
+  40
+0.4
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-32.4413
+  20
+32.7263
+  39
+0.0
+  40
+0.4
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-19.44
+  20
+17.0975
+  39
+0.0
+  40
+0.3
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-21.98
+  20
+17.0975
+  39
+0.0
+  40
+0.3
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-24.52
+  20
+8.525
+  39
+0.0
+  40
+0.3
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-27.06
+  20
+8.525
+  39
+0.0
+  40
+0.3
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-19.44
+  20
+39.64
+  39
+0.0
+  40
+0.3
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-21.98
+  20
+39.64
+  39
+0.0
+  40
+0.3
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-24.52
+  20
+31.0675
+  39
+0.0
+  40
+0.3
+  0
+CIRCLE
+  8
+Drill_Bottom
+  10
+-27.06
+  20
+31.0675
+  39
+0.0
+  40
+0.3
+  0
+POLYLINE
+  8
+Board_Outline
+  6
+CONTINUOUS
+  66
+1
+  70
+0
+  40
+0.12
+  41
+0.12
+  0
+VERTEX
+  8
+Board_Outline
+  10
+0.0
+  20
+0.0
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+-41.0
+  20
+0.0
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+-41.0
+  20
+53.0
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+0.0
+  20
+53.0
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+0.0
+  20
+0.0
+  42
+0
+  0
+SEQEND
+  0
+ENDSEC
+  0
+EOF
