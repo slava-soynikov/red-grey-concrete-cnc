@@ -8,7 +8,7 @@ Mechanics are designed in SolidWorks; the control electronics (signal conditioni
 
 Built under **Red-Grey Machines**, the name under which I design and build custom machines.
 
-![Bed formwork with foam cores before casting](docs/images/bed-casting-04.jpg)
+![The finished machine: UHPC bed, gantry with HGR20 rails and ball screw, spindle with dust shoe](docs/images/machine-front.jpeg)
 
 ## Key specifications
 
@@ -23,6 +23,21 @@ Built under **Red-Grey Machines**, the name under which I design and build custo
 | Sensors | inductive limit switches, custom tool-length sensor |
 | Working area | 800 × 1000 × 170 mm |
 | Material cost | ≈ 2 500 € (see [BOM](docs/BOM.md)) |
+
+![Complete machine on its stand with drawers, control panel and swing-out laptop tray](docs/images/machine-overview.jpeg)
+
+## Building the concrete bed
+
+The bed is cast in place on top of the stand. A melamine-board formwork defines the outer shape; foam blocks pinned to the base displace concrete and leave a ribbed, waffle-like structure that keeps the bed stiff but much lighter than a solid slab.
+
+| | |
+|---|---|
+| ![Formwork base with positioning pins](docs/images/bed-casting-01.jpg) | ![Foam cores placed in the formwork](docs/images/bed-casting-02.jpg) |
+| 1 · Formwork base with positioning pins | 2 · Foam cores placed and pinned |
+| ![Foam cores, close-up](docs/images/bed-casting-03.jpg) | ![Formwork ready for casting](docs/images/bed-casting-04.jpg) |
+| 3 · Cores and anchors, close-up | 4 · Formwork ready for casting |
+| ![After curing: concrete ribs between the foam cores](docs/images/bed-casting-05.jpg) | |
+| 5 · After curing: concrete ribs between the foam cores | |
 
 ## Repository layout
 
@@ -39,7 +54,7 @@ hardware/                       SolidWorks sources, STEP/DXF exports, Estlcam CA
   Electronic/                   PCBs (DipTrace *.dch schematics, *.dip layouts), gerber/, STEP models, BOM/
 cam/                            Estlcam tool table and settings
 firmware/driver-monitor/        ATtiny212 sketch: watches power and alarm lines of all stepper drivers
-docs/                           BOM, photos
+docs/                           BOM, photos (docs/images/)
 ```
 
 The SolidWorks folder structure is kept as designed so that assembly references resolve. Several folders still contain earlier design iterations next to the current ones; the current files are marked above.
